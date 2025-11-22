@@ -1,12 +1,11 @@
-// app/page.tsx
-import Image from "next/image"; // <-- NUEVO: para la imagen del hero
+import Image from "next/image"; 
 
 export default function Home() {
   return (
     <>
-      {/* HERO – azul corporativo, elegante */}
+     
       <section className="relative overflow-hidden bg-gradient-to-br from-slate-900 via-slate-800 to-indigo-900">
-        {/* halos suaves */}
+        
         <div className="pointer-events-none absolute inset-0">
           <div className="absolute -top-24 -left-24 h-80 w-80 rounded-full bg-indigo-400/20 blur-3xl" />
           <div className="absolute -bottom-24 -right-24 h-96 w-96 rounded-full bg-blue-400/20 blur-3xl" />
@@ -28,7 +27,7 @@ export default function Home() {
               </p>
 
               <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-                {/* primario claro sobre fondo oscuro */}
+               
                 <a
                   href="/contact"
                   className="inline-flex items-center justify-center rounded-md bg-white px-5 py-3 text-sm font-medium text-indigo-900 hover:bg-indigo-50 transition"
@@ -36,7 +35,7 @@ export default function Home() {
                   Agenda una cita
                 </a>
 
-                {/* secundario outline blanco */}
+              
                 <a
                   href="/services"
                   className="inline-flex items-center justify-center rounded-md border border-white/40 px-5 py-3 text-sm font-medium text-white hover:bg-white/10 transition"
@@ -76,7 +75,7 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Sellos de confianza – invertidos para dark hero */}
+       
         <div className="border-t border-white/10 bg-white/5 backdrop-blur">
           <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-8 px-4 py-6 opacity-90">
             <div className="flex items-center gap-2 text-sm font-medium text-indigo-100">
@@ -92,10 +91,10 @@ export default function Home() {
       </section>
 
 
-      {/* CÓMO FUNCIONA (fondo claro + mejor contraste) */}
+   
 
 
-      {/* SERVICIOS NOTARIALES */}
+     
       <section className="mx-auto max-w-6xl px-4 pb-14">
         <div className="mb-8 flex items-end justify-between">
           <div>
@@ -114,7 +113,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* BENEFICIOS / DIFERENCIADORES */}
+     
       <section className="relative overflow-hidden bg-gradient-to-br from-slate-900 via-slate-800 to-indigo-900">
         <div className="mx-auto grid max-w-6xl gap-6 px-4 py-12 md:grid-cols-4">
           <Benefit title="Confiabilidad" desc="Cada bloque refleja nuestro compromiso con la solidez y precisión" />
@@ -125,7 +124,7 @@ export default function Home() {
       </section>
 
 
-      {/* CTA FINAL */}
+     
       <section className="mx-auto max-w-6xl px-4 pb-20">
         <div className="flex flex-col items-start justify-between gap-6 rounded-2xl border bg-white p-6 md:flex-row md:items-center">
           <div>
@@ -148,7 +147,7 @@ export default function Home() {
   );
 }
 
-/* --------- Subcomponentes (sin dependencias) --------- */
+
 
 function Logo({ text }: { text: string }) {
   return (
